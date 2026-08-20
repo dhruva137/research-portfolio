@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+*.pkl
+
+# Figures under results/ are real output and are tracked; nothing else there is.
+**/results/*
+!**/results/.gitkeep
+!**/results/*.png
