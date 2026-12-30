@@ -23,7 +23,7 @@ Related repos: [nsg-intervention-profile](https://github.com/dhruva137/nsg-inter
 [nsg-stealth-pilot](https://github.com/dhruva137/nsg-stealth-pilot) ·
 [welfare-probe-detectability](https://github.com/dhruva137/welfare-probe-detectability) ·
 [activation-monitor-surface-scrub](https://github.com/dhruva137/activation-monitor-surface-scrub) ·
-[ASSAY](https://github.com/dhruva137/assay) · [Revertome](https://github.com/dhruva137/revertome)
+[Revertome](https://github.com/dhruva137/revertome)
 
 Folders other than `auditing-game` and `negative-results` are descriptions only — code to be added.
 
